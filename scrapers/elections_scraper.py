@@ -101,9 +101,9 @@ class ElectionsScraper:
             chrome_options.add_argument('--disable-gpu')
             chrome_options.add_argument('--disable-blink-features=AutomationControlled')
             chrome_options.add_argument('--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36')
-            chrome_options.binary_location = '/usr/bin/chromium'
+            chrome_options.binary_location = '/usr/bin/google-chrome-stable'
             
-            service = Service(ChromeDriverManager(chrome_type=ChromeType.CHROMIUM).install())
+            service = Service(ChromeDriverManager(chrome_type=ChromeType.GOOGLE).install())
             self.driver = webdriver.Chrome(service=service, options=chrome_options)
             self.driver.set_page_load_timeout(30)
             logger.info("Selenium WebDriver успешно инициализирован")
