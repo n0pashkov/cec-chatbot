@@ -1,0 +1,28 @@
+# Core dependencies
+aiogram==3.13.1
+sqlalchemy==2.0.35
+aiosqlite==0.20.0
+
+# RAG and ML (используем CPU версию PyTorch для Python 3.13)
+# Установка: pip install torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers>=5.1.0
+chromadb>=1.1.0
+ollama==0.4.4
+
+# Config and utilities
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+selenium>=4.36.0
+webdriver-manager>=4.0.2
+
+# Дополнительные зависимости для Python 3.13
+typing-extensions>=4.12.2
+setuptools>=75.0.0
+greenlet>=3.2.0
+
