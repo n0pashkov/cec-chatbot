@@ -1,0 +1,232 @@
+🗳️ Запуск бота 'Выборный консультант'...
+
+
+🚀 Запускаю бота...
+ℹ️  Все данные будут проиндексированы автоматически при первом запуске
+
+2025-10-27 23:48:47,430 - __main__ - INFO - 🤖 Запуск бота...
+2025-10-27 23:48:47,438 - database.db - INFO - База данных инициализирована
+2025-10-27 23:48:47,439 - __main__ - INFO - ✅ База данных инициализирована
+2025-10-27 23:48:47,439 - bot.utils.auto_init - INFO - ================================================================================
+2025-10-27 23:48:47,439 - bot.utils.auto_init - INFO - 🚀 АВТОМАТИЧЕСКАЯ ИНИЦИАЛИЗАЦИЯ КОМПОНЕНТОВ
+2025-10-27 23:48:47,439 - bot.utils.auto_init - INFO - ================================================================================
+2025-10-27 23:48:47,439 - bot.utils.auto_init - INFO - 
+1️⃣  Проверка избирательных участков...
+2025-10-27 23:48:47,445 - bot.utils.auto_init - INFO - ✅ Избирательные участки уже загружены: 4 шт.
+2025-10-27 23:48:47,446 - bot.utils.auto_init - INFO - 
+2️⃣  Проверка векторной базы знаний...
+2025-10-27 23:48:47,651 - rag.vector_store - INFO - Загружаем модель эмбеддингов: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2025-10-27 23:48:47,729 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-10-27 23:48:47,729 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2025-10-27 23:48:52,525 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+2025-10-27 23:48:55,914 - rag.vector_store - INFO - Использована существующая коллекция
+2025-10-27 23:48:55,914 - rag.vector_store - INFO - Векторное хранилище инициализировано
+2025-10-27 23:48:55,959 - bot.utils.auto_init - INFO - ✅ Векторная база знаний уже проиндексирована: 183 документов
+2025-10-27 23:48:55,959 - bot.utils.auto_init - INFO - 
+================================================================================
+2025-10-27 23:48:55,959 - bot.utils.auto_init - INFO - 📊 РЕЗУЛЬТАТЫ АВТОИНИЦИАЛИЗАЦИИ:
+2025-10-27 23:48:55,959 - bot.utils.auto_init - INFO -    • Избирательные участки: ✅ Уже существуют
+2025-10-27 23:48:55,959 - bot.utils.auto_init - INFO -    • Векторная база знаний: ✅ Проиндексирована
+2025-10-27 23:48:55,959 - bot.utils.auto_init - INFO - ================================================================================
+
+2025-10-27 23:48:55,959 - __main__ - INFO - Автообновление данных о выборах запущено
+2025-10-27 23:48:55,982 - __main__ - INFO - Роутеры подключены
+2025-10-27 23:48:55,982 - __main__ - INFO - Бот запущен и готов к работе!
+2025-10-27 23:48:55,982 - aiogram.dispatcher - INFO - Start polling
+2025-10-27 23:48:55,982 - bot.utils.elections_updater - INFO - ElectionsUpdater инициализирован: период=3 мес., интервал=24 ч.
+2025-10-27 23:48:55,982 - bot.utils.elections_updater - INFO - Запуск автоматического обновления данных о выборах
+2025-10-27 23:48:55,982 - bot.utils.elections_updater - INFO - Начало обновления данных о выборах...
+2025-10-27 23:48:55,983 - scrapers.elections_scraper - INFO - Начало инкрементального обновления данных о выборах...
+2025-10-27 23:48:55,986 - scrapers.elections_scraper - INFO - Загружено 44 существующих выборов
+2025-10-27 23:48:55,987 - scrapers.elections_scraper - INFO - Последняя дата в данных: 2025-12-21
+2025-10-27 23:48:55,987 - scrapers.elections_scraper - INFO - Инкрементальное обновление: от 2025-12-22 до 2026-01-25
+2025-10-27 23:48:55,987 - scrapers.elections_scraper - INFO - Будет спарсено 35 дат
+2025-10-27 23:48:55,987 - WDM - INFO - ====== WebDriver manager ======
+2025-10-27 23:48:56,230 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-27 23:48:56,244 - aiogram.dispatcher - INFO - Run polling for bot @cec475chatbot id=8383256598 - 'ЦИК чат бот'
+2025-10-27 23:48:56,324 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-27 23:48:56,811 - WDM - INFO - Driver [/home/justnik/.wdm/drivers/chromedriver/linux64/141.0.7390.122/chromedriver-linux64/chromedriver] found in cache
+2025-10-27 23:48:56,948 - aiogram.event - INFO - Update id=113918431 is handled. Duration 622 ms by bot id=8383256598
+2025-10-27 23:48:56,653 - scrapers.elections_scraper - INFO - Selenium WebDriver успешно инициализирован
+2025-10-27 23:49:31,085 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: Unable to receive message from renderer
+  (Session info: chrome=141.0.7390.122); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dad06 <unknown>
+#2 0x55b2b82c2de6 <unknown>
+#3 0x55b2b82c2ac9 <unknown>
+#4 0x55b2b82c0912 <unknown>
+#5 0x55b2b82c125f <unknown>
+#6 0x55b2b82cfb33 <unknown>
+#7 0x55b2b82e921b <unknown>
+#8 0x55b2b82ef9bb <unknown>
+#9 0x55b2b82c199d <unknown>
+#10 0x55b2b82e8a41 <unknown>
+#11 0x55b2b8378a0b <unknown>
+#12 0x55b2b8352be3 <unknown>
+#13 0x55b2b831f2d2 <unknown>
+#14 0x55b2b831ff91 <unknown>
+#15 0x55b2b88209e8 <unknown>
+#16 0x55b2b882484f <unknown>
+#17 0x55b2b8807ec9 <unknown>
+#18 0x55b2b88253f5 <unknown>
+#19 0x55b2b87ed74f <unknown>
+#20 0x55b2b8849cc8 <unknown>
+#21 0x55b2b8849ea3 <unknown>
+#22 0x55b2b885bf83 <unknown>
+#23 0x788b9849caa4 <unknown>
+#24 0x788b98529c6c <unknown>
+
+2025-10-27 23:49:32,100 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:33,105 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:34,132 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:35,139 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:36,165 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:37,223 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:38,303 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+
+2025-10-27 23:49:39,383 - scrapers.elections_scraper - ERROR - Ошибка при получении страницы через Selenium: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x55b2b885cfea <unknown>
+#1 0x55b2b82dab4e <unknown>
+#2 0x55b2b831e459 <unknown>
+#3 0x55b2b8352d16 <unknown>
+#4 0x55b2b834d496 <unknown>
+#5 0x55b2b834c5d2 <unknown>
+#6 0x55b2b82a2b65 <unknown>
+#7 0x55b2b88209e8 <unknown>
+#8 0x55b2b882484f <unknown>
+#9 0x55b2b8807ec9 <unknown>
+#10 0x55b2b88253f5 <unknown>
+#11 0x55b2b87ed74f <unknown>
+#12 0x55b2b82a0a00 <unknown>
+#13 0x788b9842a1ca <unknown>
+#14 0x788b9842a28b __libc_start_main
+#15 0x55b2b826432a _start
+

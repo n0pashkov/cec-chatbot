@@ -28,7 +28,6 @@ async def check_and_init_polling_stations() -> bool:
             stations = result.scalars().all()
             
             if stations:
-                logger.info(f"✅ Избирательные участки уже загружены: {len(stations)} шт.")
                 return False
             
             # Загружаем участки из JSON
@@ -126,19 +125,17 @@ async def auto_initialize_all() -> dict:
         'vector_store': None,
     }
     
-    # 1. Инициализация избирательных участков
-    logger.info("\n1️⃣  Проверка избирательных участков...")
+    # 1. Инициализация избирательных участков (без логирования, т.к. парсинг уже реализован)
     results['polling_stations_loaded'] = await check_and_init_polling_stations()
     
     # 2. Инициализация векторной базы знаний
-    logger.info("\n2️⃣  Проверка векторной базы знаний...")
+    logger.info("\n📚 Проверка векторной базы знаний...")
     results['vector_store'] = check_and_init_vector_store()
     results['vector_store_initialized'] = results['vector_store'] is not None
     
     # Итоговая информация
     logger.info("\n" + "=" * 80)
     logger.info("📊 РЕЗУЛЬТАТЫ АВТОИНИЦИАЛИЗАЦИИ:")
-    logger.info(f"   • Избирательные участки: {'✅ Загружены' if results['polling_stations_loaded'] else '✅ Уже существуют'}")
     logger.info(f"   • Векторная база знаний: {'✅ Проиндексирована' if results['vector_store_initialized'] else '⚠️  Не инициализирована'}")
     logger.info("=" * 80 + "\n")
     

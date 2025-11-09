@@ -1,246 +1,6 @@
 {
   "elections": [
     {
-      "title": "Выборы депутатов Совета депутатов сельского поселения Боградского сельсовета Боградского муниципального района Республики Хакасия пятого созыва по пятимандатному избирательному округу № 1",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Боградский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов сельского поселения Боградского сельсовета Боградского муниципального района Республики Хакасия пятого созыва по пятимандатному избирательному округу № 1 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/election/500335739/commission/e539ce36-708e-4bbe-85b3-7206197c0031/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 1,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета депутатов сельского поселения Большеербинского сельсовета Боградского муниципального района Республики Хакасия пятого созыва по трехмандатному избирательному округу № 3",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Боградский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов сельского поселения Большеербинского сельсовета Боградского муниципального района Республики Хакасия пятого созыва по трехмандатному избирательному округу № 3 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 2,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета депутатов сельского поселения Бородинского сельсовета Боградского муниципального района Республики Хакасия пятого созыва по четырехмандатному избирательному округу № 3",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Боградский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов сельского поселения Бородинского сельсовета Боградского муниципального района Республики Хакасия пятого созыва по четырехмандатному избирательному округу № 3 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 3,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета депутатов  сельского поселения Аршановского сельсовета Алтайского муниципального района Республики Хакасия пятого созыва по двухмандатному избирательному округу № 1",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Алтайский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов  сельского поселения Аршановского сельсовета Алтайского муниципального района Республики Хакасия пятого созыва по двухмандатному избирательному округу № 1 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 4,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета депутатов  сельского поселения Новороссийского сельсовета Алтайского муниципального района Республики Хакасия пятого созыва по шестимандатному избирательному округу № 1",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Алтайский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов  сельского поселения Новороссийского сельсовета Алтайского муниципального района Республики Хакасия пятого созыва по шестимандатному избирательному округу № 1 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 5,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета депутатов сельского поселения Пуланкольского сельсовета Аскизского муниципального района Республика Хакасия пятого созыва по двухмандатному избирательному округу № 3",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Аскизский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов сельского поселения Пуланкольского сельсовета Аскизского муниципального района Республика Хакасия пятого созыва по двухмандатному избирательному округу № 3 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 6,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета депутатов сельского поселения Кирбинского сельсовета Бейского муниципального района Республики Хакасия пятого созыва по пятимандатному избирательному округу № 2",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Республика Хакасия",
-      "municipality": "Бейский район",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета депутатов сельского поселения Кирбинского сельсовета Бейского муниципального района Республики Хакасия пятого созыва по пятимандатному избирательному округу № 2 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 7,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
-      "title": "Выборы депутатов Совета первого созыва Чернышевского муниципального округа Забайкальского края",
-      "date": "2025-10-26",
-      "date_formatted": "26 октября 2025 года",
-      "type": "Выборы депутатов",
-      "region": "Забайкальский край",
-      "municipality": "Чернышевский муниципальный округ",
-      "status": "upcoming",
-      "description": "Выборы депутатов Совета первого созыва Чернышевского муниципального округа Забайкальского края в регионе Забайкальский край.",
-      "election_url": "http://izbirkom.ru/",
-      "source_url": "http://izbirkom.ru/",
-      "id": 8,
-      "voting_methods": {
-        "traditional": {
-          "available": true,
-          "description": "Голосование на избирательных участках по месту регистрации"
-        },
-        "deg": {
-          "available": false,
-          "description": "Информация о дистанционном электронном голосовании уточняется"
-        }
-      },
-      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
-      "documents_required": [
-        "Паспорт гражданина РФ",
-        "Временное удостоверение личности",
-        "Военный билет (для военнослужащих)"
-      ],
-      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
-    },
-    {
       "title": "Выборы депутатов Совета депутатов сельского поселения Ефремкинского сельсовета Ширинского муниципального района Республики Хакасия пятого созыва",
       "date": "2025-11-09",
       "date_formatted": "9 ноября 2025 года",
@@ -251,7 +11,7 @@
       "description": "Выборы депутатов Совета депутатов сельского поселения Ефремкинского сельсовета Ширинского муниципального района Республики Хакасия пятого созыва в регионе Республика Хакасия.",
       "election_url": "http://izbirkom.ru/election/492890804/commission/158472e3-18db-4def-b066-7dc29398f69e/",
       "source_url": "http://izbirkom.ru/",
-      "id": 9,
+      "id": 1,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -281,7 +41,7 @@
       "description": "Дополнительные выборы депутата Совета депутатов муниципального образования \"Кабанский район\" седьмого созыва по одномандатному избирательному округу №4 \"Брянский\" в регионе Республика Бурятия.",
       "election_url": "http://izbirkom.ru/election/500992213/commission/a18e8a2f-9621-465d-be95-d1c63595e3e7/",
       "source_url": "http://izbirkom.ru/",
-      "id": 10,
+      "id": 2,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -309,9 +69,9 @@
       "municipality": "Калевальский муниципальный район",
       "status": "upcoming",
       "description": "Отложенное голосование на выборах Главы Луусалмского сельского поселения в регионе Республика Карелия.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501156968/commission/d9ad9848-be6b-4116-b02f-7096c1bd3f08/",
       "source_url": "http://izbirkom.ru/",
-      "id": 11,
+      "id": 3,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -339,9 +99,9 @@
       "municipality": "Лоухский муниципальный район",
       "status": "upcoming",
       "description": "Отложенное голосование на дополнительных выборах депутата Совета Амбарнского сельского поселения пятого созыва по одномандатному избирательному округу №1 в регионе Республика Карелия.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501192995/commission/3a09dc58-db7b-4929-b36a-696a7469aaac/",
       "source_url": "http://izbirkom.ru/",
-      "id": 12,
+      "id": 4,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -369,9 +129,9 @@
       "municipality": "Среднеколымский улус (район)",
       "status": "upcoming",
       "description": "Выборы главы сельского поселения \"Мятисский 2-й наслег\" муниципального района \"Среднеколымский улус (район)\" Республики Саха (Якутия) в регионе Республика Саха (Якутия).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501851467/commission/4af274f7-d4b2-4a2c-98ef-6bfff976b266/",
       "source_url": "http://izbirkom.ru/",
-      "id": 13,
+      "id": 5,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -399,9 +159,9 @@
       "municipality": "Орджоникидзевский район",
       "status": "upcoming",
       "description": "Повторные выборы депутатов Совета депутатов сельского поселения Приискового сельсовета Орджоникидзевского муниципального района пятого созыва по трем незамещенным мандатам в семимандатном избирательном округе № 1 в регионе Республика Хакасия.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503473150/commission/a5c60d87-bf25-4543-beb1-8abd0100ca7e/",
       "source_url": "http://izbirkom.ru/",
-      "id": 14,
+      "id": 6,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -431,7 +191,7 @@
       "description": "Выборы депутатов Собрания депутатов сельского поселения \"сельсовет Гиндибский\" седьмого созыва в регионе Республика Дагестан.",
       "election_url": "http://izbirkom.ru/election/501454998/commission/412f649c-b22e-4067-ab7f-00c4e15beec6/",
       "source_url": "http://izbirkom.ru/",
-      "id": 15,
+      "id": 7,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -459,9 +219,9 @@
       "municipality": "Кежемский муниципальный округ",
       "status": "upcoming",
       "description": "Повторные выборы депутата Кежемского окружного Совета депутатов первого созыва по одномандатному избирательному округу № 7 в регионе Красноярский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503476064/commission/25ec146e-7aac-4454-8ac9-c5a1996a27b9/",
       "source_url": "http://izbirkom.ru/",
-      "id": 16,
+      "id": 8,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -489,9 +249,9 @@
       "municipality": "Идринско-Краснотуранский муниципальный округ",
       "status": "upcoming",
       "description": "Повторные выборы депутата Идринско-Краснотуранского окружного Совета депутатов первого созыва по одномандатному избирательному округу № 12 в регионе Красноярский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503476012/commission/70baad2b-0483-4007-a6a4-3615164a6fdb/",
       "source_url": "http://izbirkom.ru/",
-      "id": 17,
+      "id": 9,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -519,9 +279,9 @@
       "municipality": "Курагинский муниципальный округ",
       "status": "upcoming",
       "description": "Повторные выборы депутата Курагинского окружного Совета депутатов первого созыва по одномандатному избирательному округу № 10 в регионе Красноярский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503474967/commission/133ca19b-1976-496a-ad94-1240d72c9bf0/",
       "source_url": "http://izbirkom.ru/",
-      "id": 18,
+      "id": 10,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -549,9 +309,9 @@
       "municipality": "Северо-Енисейский муниципальный округ",
       "status": "upcoming",
       "description": "Выборы депутатов Северо-Енисейского окружного Совета депутатов седьмого созыва в регионе Красноярский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/502413117/commission/1ed0c47b-fcbf-45f1-8471-4410c670fadc/",
       "source_url": "http://izbirkom.ru/",
-      "id": 19,
+      "id": 11,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -579,9 +339,9 @@
       "municipality": "Удомельский муниципальный округ",
       "status": "upcoming",
       "description": "Досрочные выборы депутатов Думы Удомельского муниципального округа Тверской области третьего созыва в регионе Тверская область.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501342014/commission/8e192d0c-a988-4c2a-a1cf-009dc4a1ec83/",
       "source_url": "http://izbirkom.ru/",
-      "id": 20,
+      "id": 12,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -609,9 +369,9 @@
       "municipality": "Чебаркульский городской округ",
       "status": "upcoming",
       "description": "Выборы депутата Собрания депутатов Чебаркульского городского округа седьмого созыва по одномандатному избирательному округу №19 в регионе Челябинская область.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501221243/commission/86a7cba5-4444-4308-962c-c58f74bb4ff0/",
       "source_url": "http://izbirkom.ru/",
-      "id": 21,
+      "id": 13,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -641,7 +401,7 @@
       "description": "Выборы депутатов Собрания депутатов Гашунского сельского муниципального образования Республики Калмыкия четвертого созыва в регионе Республика Калмыкия.",
       "election_url": "http://izbirkom.ru/election/501323944/commission/01596343-29da-43b3-9d15-b8abd1160f6e/",
       "source_url": "http://izbirkom.ru/",
-      "id": 22,
+      "id": 14,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -669,9 +429,9 @@
       "municipality": "Муниципальное образование Александровский район",
       "status": "upcoming",
       "description": "Выборы Главы Александровского сельского поселения в регионе Томская область.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/500095875/commission/868d6a8d-959d-44e9-be32-675cec24081d/",
       "source_url": "http://izbirkom.ru/",
-      "id": 23,
+      "id": 15,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -699,9 +459,9 @@
       "municipality": "Агрызский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета муниципального образования город Агрыз Агрызского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501516598/commission/b8f8a33c-d384-4601-b976-6e248fc6233b/",
       "source_url": "http://izbirkom.ru/",
-      "id": 24,
+      "id": 16,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -729,9 +489,9 @@
       "municipality": "Агрызский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Крындинского сельского поселения Агрызского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501518824/commission/d86c1e80-739b-42d0-b46f-00efdee975e6/",
       "source_url": "http://izbirkom.ru/",
-      "id": 25,
+      "id": 17,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -759,9 +519,9 @@
       "municipality": "Мамадышский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета города Мамадыш Мамадышского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501513607/commission/0b8191c2-d48f-45eb-9b29-27d849a1964d/",
       "source_url": "http://izbirkom.ru/",
-      "id": 26,
+      "id": 18,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -789,9 +549,9 @@
       "municipality": "Алексеевский муниципальный район",
       "status": "upcoming",
       "description": "Повторные выборы депутата Совета Большеполянского сельского поселения Алексеевского муниципального района Республики Татарстан пятого созыва по одномандатному избирательному округу № 3 в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503404455/commission/489e0026-8fa6-4a8b-8057-7ab1e082c3df/",
       "source_url": "http://izbirkom.ru/",
-      "id": 27,
+      "id": 19,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -819,9 +579,9 @@
       "municipality": "Балтасинский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Ципьинского сельского поселения Балтасинского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501826695/commission/6ccd5311-838e-4ee5-a36c-4b7e9483b8f1/",
       "source_url": "http://izbirkom.ru/",
-      "id": 28,
+      "id": 20,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -849,9 +609,9 @@
       "municipality": "Высокогорский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Айбашского сельского поселения Высокогорского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501825401/commission/09b41423-2ad2-4205-abe6-d47c853c0c33/",
       "source_url": "http://izbirkom.ru/",
-      "id": 29,
+      "id": 21,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -879,9 +639,9 @@
       "municipality": "Дрожжановский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Старочукалинского сельского поселения Дрожжановского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501516158/commission/99334783-5588-45e9-a3c4-ee4ab0b88685/",
       "source_url": "http://izbirkom.ru/",
-      "id": 30,
+      "id": 22,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -909,9 +669,9 @@
       "municipality": "Рыбно-Слободский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутата Совета Шетнево-Тулушского сельского поселения Рыбно-Слободского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501328924/commission/216d971b-dab2-4833-8cf7-abd9f91618a9/",
       "source_url": "http://izbirkom.ru/",
-      "id": 31,
+      "id": 23,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -939,9 +699,9 @@
       "municipality": "Тукаевский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Азьмушкинского сельского поселения Тукаевского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501514562/commission/1c5e7e84-e55d-4d69-8a54-3446702ec0e6/",
       "source_url": "http://izbirkom.ru/",
-      "id": 32,
+      "id": 24,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -969,9 +729,9 @@
       "municipality": "Тукаевский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Бетькинского сельского поселения Тукаевского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501514710/commission/7cbb2b74-6d49-4c4a-aeaf-77f69edb17d9/",
       "source_url": "http://izbirkom.ru/",
-      "id": 33,
+      "id": 25,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -999,9 +759,9 @@
       "municipality": "Альметьевский муниципальный район",
       "status": "upcoming",
       "description": "Повторные выборы депутата Ерсубайкинского сельского Совета Альметьевского муниципального района Республики Татарстан пятого созыва по Ерсубайкинскому одномандатному избирательному округу № 2 в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503407184/commission/50c0fcbe-3615-46a3-b31e-9065d342638e/",
       "source_url": "http://izbirkom.ru/",
-      "id": 34,
+      "id": 26,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1029,9 +789,9 @@
       "municipality": "Елабужский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Костенеевского сельского поселения Елабужского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501450924/commission/354ac5c0-c53e-47fb-9170-940a14a2ca4b/",
       "source_url": "http://izbirkom.ru/",
-      "id": 35,
+      "id": 27,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1059,9 +819,9 @@
       "municipality": "Елабужский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Мурзихинского сельского поселения Елабужского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501514677/commission/06cc9d58-e384-440e-9393-8be290fd6e13/",
       "source_url": "http://izbirkom.ru/",
-      "id": 36,
+      "id": 28,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1089,9 +849,9 @@
       "municipality": "Нижнекамский муниципальный район",
       "status": "upcoming",
       "description": "Выборы депутатов Совета Старошешминского сельского поселения Нижнекамского муниципального района Республики Татарстан пятого созыва в регионе Республика Татарстан (Татарстан).",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501348106/commission/c3f4175e-5be8-4051-973f-43a045d2a210/",
       "source_url": "http://izbirkom.ru/",
-      "id": 37,
+      "id": 29,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1119,9 +879,9 @@
       "municipality": "Олюторский муниципальный район Камчатского края Российской Федерации",
       "status": "upcoming",
       "description": "Досрочные выборы главы сельского поселения \"село Апука\" в регионе Камчатский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503485223/commission/060e83e4-808e-4762-ad03-dfeaab8ed24a/",
       "source_url": "http://izbirkom.ru/",
-      "id": 38,
+      "id": 30,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1149,9 +909,9 @@
       "municipality": "Пенжинский муниципальный район",
       "status": "upcoming",
       "description": "Дополнительные выборы депутатов Совета депутатов сельского поселения \"село Слаутное\" шестого созыва в регионе Камчатский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503489440/commission/93412d58-4bff-45da-a86a-58de879c8e59/",
       "source_url": "http://izbirkom.ru/",
-      "id": 39,
+      "id": 31,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1179,9 +939,9 @@
       "municipality": "Туапсинский муниципальный округ Краснодарского края",
       "status": "upcoming",
       "description": "Дополнительные выборы депутата Совета муниципального образования Туапсинский муниципальный округ Краснодарского края по Горному трехмандатному избирательному округу № 3 в регионе Краснодарский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501223418/commission/6d5ae4d8-361a-41af-bf0f-c52a7882fd75/",
       "source_url": "http://izbirkom.ru/",
-      "id": 40,
+      "id": 32,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1209,9 +969,9 @@
       "municipality": "Кущевский район",
       "status": "upcoming",
       "description": "Досрочные выборы главы Глебовского сельского поселения Кущевского муниципального района Краснодарского края в регионе Краснодарский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503508257/commission/d4f77a5c-1540-4b4e-8ede-a91d9d525126/",
       "source_url": "http://izbirkom.ru/",
-      "id": 41,
+      "id": 33,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1239,9 +999,9 @@
       "municipality": "Усть-Лабинский район",
       "status": "upcoming",
       "description": "Досрочные выборы главы Суворовского сельского поселения Усть-Лабинского района в регионе Краснодарский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503507808/commission/aae8f040-cfc2-4a35-9a7d-a9e6ba46f77c/",
       "source_url": "http://izbirkom.ru/",
-      "id": 42,
+      "id": 34,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1269,9 +1029,9 @@
       "municipality": "Тихорецкий район",
       "status": "upcoming",
       "description": "Досрочные выборы главы Братского сельского поселения Тихорецкого муниципального района Краснодарского края в регионе Краснодарский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503507571/commission/967990b9-c9a6-4533-b357-0544ebd227bb/",
       "source_url": "http://izbirkom.ru/",
-      "id": 43,
+      "id": 35,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1299,9 +1059,9 @@
       "municipality": "муниципальный район Красногорский район",
       "status": "upcoming",
       "description": "Повторные выборы главы Соусканихинского сельсовета Красногорского района Алтайского края в регионе Алтайский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503480704/commission/6d8545e0-2d01-4501-879f-4a7481f5d0cb/",
       "source_url": "http://izbirkom.ru/",
-      "id": 44,
+      "id": 36,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1329,9 +1089,9 @@
       "municipality": "муниципальный район Романовский район",
       "status": "upcoming",
       "description": "Досрочные выборы главы Сидоровского сельсовета Романовского района Алтайского края в регионе Алтайский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/501398488/commission/f7e6ce35-8b75-4964-bfa8-678175764985/",
       "source_url": "http://izbirkom.ru/",
-      "id": 45,
+      "id": 37,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1359,9 +1119,9 @@
       "municipality": "муниципальный район Тальменский район",
       "status": "upcoming",
       "description": "Досрочные выборы главы Луговского сельсовета Тальменского района Алтайского края в регионе Алтайский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503401906/commission/0713477b-a56c-4ca1-8616-f521a47bb89b/",
       "source_url": "http://izbirkom.ru/",
-      "id": 46,
+      "id": 38,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1389,9 +1149,9 @@
       "municipality": "Хасанский муниципальный округ",
       "status": "upcoming",
       "description": "Дополнительные выборы депутата Думы Хасанского муниципального округа Приморского края по одномандатному избирательному округу № 4 в регионе Приморский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503339779/commission/a5d9f7cd-89d5-426c-8863-94e7bc1e21cd/",
       "source_url": "http://izbirkom.ru/",
-      "id": 47,
+      "id": 39,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1419,9 +1179,9 @@
       "municipality": "Хасанский муниципальный округ",
       "status": "upcoming",
       "description": "Повторные выборы депутата Думы Хасанского муниципального округа Приморского края по одномандатному избирательному округу № 11 в регионе Приморский край.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503395316/commission/989c40aa-c2ef-4520-8257-13f0b50451e4/",
       "source_url": "http://izbirkom.ru/",
-      "id": 48,
+      "id": 40,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1449,9 +1209,9 @@
       "municipality": "Пролетарский район",
       "status": "upcoming",
       "description": "Досрочные выборы депутатов Собрания депутатов Буденновского сельского поселения шестого созыва в регионе Ростовская область.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503494126/commission/e26b017d-7e68-4cef-9dae-a19efa959275/",
       "source_url": "http://izbirkom.ru/",
-      "id": 49,
+      "id": 41,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1481,7 +1241,7 @@
       "description": "Дополнительные выборы депутата Совета депутатов муниципального образования \"Кабанский район\" седьмого созыва по одномандатному избирательному округу №1 \"Оймурский\" в регионе Республика Бурятия.",
       "election_url": "http://izbirkom.ru/election/503489429/commission/417a34b2-af55-4807-9932-056ded520147/",
       "source_url": "http://izbirkom.ru/",
-      "id": 50,
+      "id": 42,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1509,9 +1269,9 @@
       "municipality": "Калевальский муниципальный район",
       "status": "upcoming",
       "description": "Отложенное голосование на выборах Главы Луусалмского сельского поселения в регионе Республика Карелия.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503490114/commission/a851abba-c727-4a54-b2d4-5e30be1c806c/",
       "source_url": "http://izbirkom.ru/",
-      "id": 51,
+      "id": 43,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1539,9 +1299,69 @@
       "municipality": "Лоухский муниципальный район",
       "status": "upcoming",
       "description": "Досрочные выборы Главы Амбарнского сельского поселения в регионе Республика Карелия.",
-      "election_url": "http://izbirkom.ru/",
+      "election_url": "http://izbirkom.ru/election/503490600/commission/de0beacd-ea03-4f13-a346-1fac3cd380cb/",
       "source_url": "http://izbirkom.ru/",
-      "id": 52,
+      "id": 44,
+      "voting_methods": {
+        "traditional": {
+          "available": true,
+          "description": "Голосование на избирательных участках по месту регистрации"
+        },
+        "deg": {
+          "available": false,
+          "description": "Информация о дистанционном электронном голосовании уточняется"
+        }
+      },
+      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
+      "documents_required": [
+        "Паспорт гражданина РФ",
+        "Временное удостоверение личности",
+        "Военный билет (для военнослужащих)"
+      ],
+      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
+    },
+    {
+      "title": "Дополнительные выборы депутатов городского Совета депутатов городского поселения \"Город Олекминск\" муниципального района \"Олекминский район\" Республики Саха (Якутия) пятого созыва",
+      "date": "2026-01-25",
+      "date_formatted": "25 января 2026 года",
+      "type": "Довыборы",
+      "region": "Республика Саха (Якутия)",
+      "municipality": "Олекминский район",
+      "status": "upcoming",
+      "description": "Дополнительные выборы депутатов городского Совета депутатов городского поселения \"Город Олекминск\" муниципального района \"Олекминский район\" Республики Саха (Якутия) пятого созыва в регионе Республика Саха (Якутия).",
+      "election_url": "http://izbirkom.ru/election/503613436/commission/97760d51-8ce0-479c-b7df-593cbcd0db23/",
+      "source_url": "http://izbirkom.ru/",
+      "id": 45,
+      "voting_methods": {
+        "traditional": {
+          "available": true,
+          "description": "Голосование на избирательных участках по месту регистрации"
+        },
+        "deg": {
+          "available": false,
+          "description": "Информация о дистанционном электронном голосовании уточняется"
+        }
+      },
+      "voting_locations": "Голосование проводится на избирательных участках. Найти свой участок можно на сайте ЦИК России или через бота.",
+      "documents_required": [
+        "Паспорт гражданина РФ",
+        "Временное удостоверение личности",
+        "Военный билет (для военнослужащих)"
+      ],
+      "additional_info": "Для получения подробной информации обратитесь на сайт ЦИК России: http://www.izbirkom.ru или позвоните на горячую линию: 8-800-200-00-20"
+    },
+    {
+      "title": "Досрочные выборы главы городского поселения \"Город Олекминск\" муниципального района \"Олекминский район\" Республики Саха (Якутия)",
+      "date": "2026-01-25",
+      "date_formatted": "25 января 2026 года",
+      "type": "Досрочные выборы",
+      "region": "Республика Саха (Якутия)",
+      "municipality": "Олекминский район",
+      "status": "upcoming",
+      "description": "Досрочные выборы главы городского поселения \"Город Олекминск\" муниципального района \"Олекминский район\" Республики Саха (Якутия) в регионе Республика Саха (Якутия).",
+      "election_url": "http://izbirkom.ru/election/503613259/commission/15f1c64c-491d-4061-a4f4-868a14cc47bd/",
+      "source_url": "http://izbirkom.ru/",
+      "id": 46,
       "voting_methods": {
         "traditional": {
           "available": true,
@@ -1565,7 +1385,7 @@
     "source": "Центральная избирательная комиссия Российской Федерации",
     "website": "http://www.izbirkom.ru",
     "hotline": "8-800-200-00-20",
-    "last_updated": "2025-10-21 23:17:01",
+    "last_updated": "2025-11-09 15:25:01",
     "update_frequency": "Информация обновляется автоматически каждые 24 часа",
     "data_source": "Календарь выборов с сайта ЦИК РФ"
   }
